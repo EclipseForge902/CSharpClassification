@@ -1,0 +1,7 @@
+﻿services:
+  csharpclassification:
+    image: csharpclassification
+    build:
+      context: .
+      dockerfile: CSharpClassification/Dockerfile
+
